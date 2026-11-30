@@ -238,6 +238,40 @@ export default function Home() {
           </div>
         </section>
 
+        {/* Proof */}
+        <section className="band paper-1 container py-24 lg:py-32">
+          <div className="grid gap-12 lg:grid-cols-12 lg:items-end">
+            <div className="lg:col-span-7">
+              <p className="eyebrow mb-4">Proof, not promises</p>
+              <h2 className="text-balance text-4xl leading-tight sm:text-5xl">
+                We run it at home first.
+              </h2>
+              <p className="mt-5 max-w-xl text-lg text-muted-foreground">
+                Our first project is a lived-in home in Mabalacat City. Alexa, Apple Home and Google Home, 59
+                automations and motorized curtains, running every day.
+              </p>
+              <Link
+                href="/case-studies/mabalacat-home"
+                className="mt-8 inline-flex items-center gap-1 text-sm underline underline-offset-4"
+              >
+                Read the case study <ArrowUpRight className="h-4 w-4" />
+              </Link>
+            </div>
+            <dl className="grid grid-cols-3 gap-px overflow-hidden rounded-lg border bg-border lg:col-span-5">
+              {[
+                ["7", "rooms"],
+                ["59", "automations"],
+                ["3", "platforms"],
+              ].map(([v, l]) => (
+                <div key={l} className="bg-background p-6">
+                  <dd className="font-display text-5xl leading-none">{v}</dd>
+                  <dt className="mt-3 text-xs uppercase tracking-wide text-muted-foreground">{l}</dt>
+                </div>
+              ))}
+            </dl>
+          </div>
+        </section>
+
         {/* Where we work */}
         <section className="band shade-1 container py-24 lg:py-32">
           <p className="eyebrow mb-4">Where we work</p>

@@ -13,6 +13,7 @@ const routes: { path: string; priority: number }[] = [
   ...provincePages.map((p) => ({ path: `/areas/${p.slug}`, priority: 0.8 })),
   ...cityPages.map((c) => ({ path: `/smart-home-installation/${c.slug}`, priority: 0.8 })),
   { path: "/for-builders", priority: 0.7 },
+  { path: "/case-studies/mabalacat-home", priority: 0.7 },
   { path: "/alexa", priority: 0.9 },
   { path: "/apple-home", priority: 0.9 },
   { path: "/google-home", priority: 0.9 },

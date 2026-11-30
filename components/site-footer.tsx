@@ -23,6 +23,7 @@ const columns = [
     links: [
       { name: "Blog", href: "/blog" },
       { name: "FAQs", href: "/faqs" },
+      { name: "Case Study", href: "/case-studies/mabalacat-home" },
     ],
   },
   {
