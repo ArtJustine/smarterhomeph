@@ -18,9 +18,9 @@ export const blogSeo: Record<number, { slug: string; keyword: string; title: str
   3: {
     slug: "smart-home-voice-assistant",
     keyword: "smart home voice assistant",
-    title: "Smart Home Voice Assistants: Where Alexa and Google Assistant Are Heading",
+    title: "Smart Home Voice Assistant in the Philippines: Alexa, Google Home and Siri AI Compared",
     description:
-      "How a smart home voice assistant like Alexa or Google Assistant is changing home automation, and what to expect from the next generation.",
+      "Which smart home voice assistant works in the Philippines today? Alexa, Google Home and Siri AI checked, including what Alexa+ and Gemini for Home still lack here.",
   },
   4: {
     slug: "smart-home-energy-saving",

@@ -218,9 +218,9 @@ const BLOG_POSTS_DETAIL: Record<number, {
     )
   },
   3: {
-    title: "Smart Home Voice Assistants: Where Alexa and Google Assistant Are Heading",
-    subtitle: "Explore how voice assistant technology is evolving and what it means for the future of home automation.",
-    date: "March 10, 2025",
+    title: "Smart Home Voice Assistant in the Philippines: Alexa, Google Home and Siri AI Compared",
+    subtitle: "The AI versions of Alexa, Google Home and Siri are out in some countries. Here is which ones actually work in a Filipino home today.",
+    date: "December 1, 2026",
     author: "Art Gonzales",
     authorRole: "Smarter Home PH",
     authorAvatar: "",
@@ -230,18 +230,46 @@ const BLOG_POSTS_DETAIL: Record<number, {
     content: (
       <>
         <p className="text-xl leading-relaxed text-foreground">
-          For years, the smart home voice assistant has been somewhat transactional: "Turn on the lights," "What is the weather today?" or "Set a timer for 10 minutes." However, the integration of Large Language Models (LLMs) and advanced local processing is changing everything, turning smart assistants into proactive, contextual home co-pilots.
+          A smart home voice assistant in the Philippines is no longer one simple choice. I run Alexa, Google Home and Apple Home side by side in my own house, and all three companies now have a new AI version. They are launching in different countries at different speeds, so I checked what actually works here. Everything below was checked on December 1, 2026.
         </p>
-        <h2 className="text-3xl sm:text-4xl mt-14 mb-4">From Commands to Conversations</h2>
+
+        <h2 className="text-3xl sm:text-4xl mt-14 mb-4">Alexa: the regular one works, Alexa+ is not here</h2>
         <p className="leading-relaxed text-muted-foreground">
-          The next generation of voice assistants won't require rigid, exact commands. You can simply state, "The room feels a bit stuffy," and the assistant will intelligently correlate your request with ambient temperature and air quality data, deciding to turn on the ceiling fan or adjust the ventilation system.
+          Regular Alexa in English works in the Philippines. Amazon has officially shipped Echo speakers here since 2021, with local news and radio stations. Alexa+, the AI version, is another story. Amazon's list has 13 countries so far, from the US and UK to India and Japan, and the Philippines is not one of them. Amazon says it will add more than 10 countries in 2027, but that is not a promise for us.
         </p>
-        <h2 className="text-3xl sm:text-4xl mt-14 mb-4">Local Processing & Absolute Privacy</h2>
+
+        <h2 className="text-3xl sm:text-4xl mt-14 mb-4">Google Home: Gemini for Home has not reached us</h2>
         <p className="leading-relaxed text-muted-foreground">
-          One of the biggest concerns with voice assistants has been data privacy—audio clips being transmitted to cloud servers for analysis. Future integrations utilize powerful neural processors built directly into home automation servers, allowing voice recognition to occur completely offline. Your conversations remain inside your home.
+          Gemini for Home is Google's AI voice assistant for Nest speakers and displays. It replaces the older Google Assistant. Google's early access list has 25 countries today, including Singapore and Taiwan, and the Philippines is not on it. The new Google Home Speaker has no Philippine price or release date either. The full conversation mode, Gemini Live, also needs a paid Google Home Premium plan. So as far as Google's own list shows, Google speakers here are still on the older Assistant.
+        </p>
+
+        <h2 className="text-3xl sm:text-4xl mt-14 mb-4">Siri AI: it works, but not on the home hardware</h2>
+        <p className="leading-relaxed text-muted-foreground">
+          This is the one I can test myself. Siri AI runs on my iPhone, my Mac and my iPad here in the Philippines, in English. It is not running on my HomePod or my Apple TV. Apple's support page lists Apple TV 4K on tvOS 27.2.1 as supported when a Siri AI iPhone is nearby, but it has not shown up on mine. It does not mention HomePod at all.
+        </p>
+        <p className="leading-relaxed text-muted-foreground">
+          Apple's own display for it, the HomeView, went on sale on November 13 in eight countries. The Philippines was not one of them, and Apple has not announced a Philippine date. A few more limits to know. Siri AI needs an iPhone 15 Pro or newer. It is still in beta. Apple also says the server-side features have daily usage limits, and that more access may cost money later.
+        </p>
+
+        <h2 className="text-3xl sm:text-4xl mt-14 mb-4">So which one is working?</h2>
+        <ul className="list-disc space-y-2 pl-6 leading-relaxed text-muted-foreground">
+          <li><strong className="text-foreground">Siri AI</strong> is the only new AI assistant you can use in the Philippines today, on your iPhone, Mac or iPad.</li>
+          <li><strong className="text-foreground">Alexa</strong> is the one that works on speakers in the room, but it is the regular version.</li>
+          <li><strong className="text-foreground">Google Home</strong> also works as a regular assistant, with Gemini for Home still not open here.</li>
+        </ul>
+        <p className="mt-4 leading-relaxed text-muted-foreground">
+          The catch is that the AI one lives on your devices, and the always-listening one on the wall is still the old kind. For a hands-free home, that means Alexa or Google speakers for now.
+        </p>
+
+        <h2 className="text-3xl sm:text-4xl mt-14 mb-4">What I would do with this</h2>
+        <p className="leading-relaxed text-muted-foreground">
+          Do not build your home around one assistant. Each of the three will get its AI version here at a different time, and nobody can tell you the order. In my house, Home Assistant runs the logic locally, and Alexa, Apple Home and Google Home sit on top. When one gets its upgrade here, nothing needs to be rewired. You just start using it. Buy devices that work with all three, and the lights, curtains and locks follow you.
+        </p>
+        <p className="leading-relaxed text-muted-foreground">
+          Want a home set up this way? Send us your rooms on the <Link href="/contact" className="underline underline-offset-4">contact page</Link> and we will plan it with you. You can also see it running in our <Link href="/case-studies/mabalacat-home" className="underline underline-offset-4">Mabalacat home case study</Link>.
         </p>
         <blockquote className="my-10 border-l-2 border-primary pl-6 font-display text-2xl italic leading-snug sm:text-3xl">
-          "Artificial intelligence in the home should be felt, not seen, operating behind the scenes to streamline your day."
+          "The best voice assistant for your home is the one that works in your country today."
         </blockquote>
       </>
     )
