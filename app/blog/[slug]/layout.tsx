@@ -6,7 +6,7 @@ import { BUSINESS_ID, abs, breadcrumb, graph, webPage } from "@/lib/schema"
 
 const published: Record<number, string> = {
   1: "2025-03-20", 2: "2025-03-15", 3: "2025-03-10", 4: "2025-03-05",
-  5: "2025-02-28", 6: "2025-02-23", 7: "2026-11-11", 8: "2026-11-28",
+  5: "2025-02-28", 6: "2025-02-23", 7: "2026-11-11", 8: "2026-11-28", 9: "2026-12-01",
 }
 
 function getPost(slug: string) {

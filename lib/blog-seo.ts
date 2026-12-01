@@ -57,6 +57,13 @@ export const blogSeo: Record<number, { slug: string; keyword: string; title: str
     description:
       "Cut your aircon electricity bill in the Philippines with five smart home automations, from 25°C schedules to window sensors, plus brownout and wifi checks.",
   },
+  9: {
+    slug: "does-cctv-stop-burglars-philippines",
+    keyword: "does cctv stop burglars philippines",
+    title: "Does CCTV Stop Burglars in the Philippines? What Worked in Our Neighborhood",
+    description:
+      "Does CCTV stop burglars in the Philippines? In 10 years, 24 of 28 burglarized homes on our street had cameras. Here is what research says and what worked instead.",
+  },
 }
 
 export const blogSlugToId = (slug: string): number | undefined =>

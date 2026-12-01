@@ -640,6 +640,97 @@ const BLOG_POSTS_DETAIL: Record<number, {
         </p>
       </>
     )
+  },
+  9: {
+    title: "Does CCTV Stop Burglars in the Philippines? What Worked in Our Neighborhood",
+    subtitle: "Ten years, 28 burglaries and 24 homes with cameras. Why CCTV alone falls short, and what we used instead.",
+    date: "December 1, 2026",
+    author: "Art Gonzales",
+    authorRole: "Smarter Home PH",
+    authorAvatar: "",
+    readTime: "4 min read",
+    category: "Security",
+    image: "https://images.unsplash.com/photo-1563986768609-322da13575f3?q=80&w=1200&auto=format&fit=crop",
+    content: (
+      <>
+        <p className="text-xl leading-relaxed text-foreground">
+          Does CCTV stop burglars in the Philippines? In our neighborhood, not really. Most Filipino homeowners buy cameras first because it feels like the obvious move. After ten years here, I don't think it works that way.
+        </p>
+
+        <h2 className="text-3xl sm:text-4xl mt-14 mb-4">What happened in our neighborhood</h2>
+        <p className="leading-relaxed text-muted-foreground">
+          In the ten years we've lived here, there were 28 burglary incidents. 24 of those homes had a CCTV system.
+        </p>
+        <p className="leading-relaxed text-muted-foreground">
+          So the cameras were there. They recorded everything. The burglaries happened anyway.
+        </p>
+        <p className="leading-relaxed text-muted-foreground">
+          Our house never had that problem. We didn't have more cameras than anyone else. What we had was motion sensors and smart lighting.
+        </p>
+        <p className="leading-relaxed text-muted-foreground">
+          To be fair, this is one neighborhood and not a lab study. I can't tell you the exact share of homes here that had CCTV, so treat this as what we saw, not as proof. But the pattern is hard to ignore.
+        </p>
+
+        <h2 className="text-3xl sm:text-4xl mt-14 mb-4">Why CCTV doesn't stop a burglar</h2>
+        <p className="leading-relaxed text-muted-foreground">
+          A camera records what already happened. It doesn't do anything in the moment. A few reasons it falls short:
+        </p>
+        <ul className="list-disc space-y-2 pl-5 leading-relaxed text-muted-foreground">
+          <li><strong className="text-foreground">Nobody is watching.</strong> Most home systems record to a box and that's it. If no one checks the feed live, the footage only helps you after the loss.</li>
+          <li><strong className="text-foreground">Burglars cover up.</strong> Masks, caps and hoodies are cheap. Footage of a covered face doesn't help much.</li>
+          <li><strong className="text-foreground">Cameras get ignored.</strong> Someone who has already decided to break in isn't going to walk away because of a dome on the wall.</li>
+          <li><strong className="text-foreground">Footage arrives late.</strong> You find out when you get home, or when a neighbor tells you.</li>
+        </ul>
+
+        <h2 className="text-3xl sm:text-4xl mt-14 mb-4">What the research says</h2>
+        <p className="leading-relaxed text-muted-foreground">
+          This matches the research. A 40-year review of CCTV studies (Piza, Welsh, Farrington and Thomas, 2019) found that CCTV is linked to a modest drop in crime. The biggest and most consistent effects were in car parks. Schemes with active monitoring did better than passive ones. Schemes that combined cameras with other measures did better than cameras alone.
+        </p>
+        <p className="leading-relaxed text-muted-foreground">
+          In other words, cameras can help, but they work best as one layer, and they work better when someone is actually watching.
+        </p>
+
+        <h2 className="text-3xl sm:text-4xl mt-14 mb-4">What worked for us: motion sensors and smart lighting</h2>
+        <p className="leading-relaxed text-muted-foreground">
+          Burglars like dark, quiet and unnoticed. Motion sensors and lighting take that away.
+        </p>
+        <ul className="list-disc space-y-2 pl-5 leading-relaxed text-muted-foreground">
+          <li><strong className="text-foreground">Motion sensors cover the entry points.</strong> Gate, side of the house, back door, windows. The moment something moves, you know.</li>
+          <li><strong className="text-foreground">Lights come on right away.</strong> A dark yard turns into a lit one in a second. That alone makes a lot of people leave.</li>
+          <li><strong className="text-foreground">You get alerted live.</strong> A notification on your phone or a light or sound inside the house tells you now, not tomorrow.</li>
+          <li><strong className="text-foreground">The house looks lived in.</strong> Smart lighting on a schedule makes it look like someone is home even when the family is out.</li>
+        </ul>
+        <p className="leading-relaxed text-muted-foreground">
+          The difference is simple. CCTV tells you what happened. Sensors and lighting act while it's happening, so the burglar is the one who feels watched.
+        </p>
+
+        <h2 className="text-3xl sm:text-4xl mt-14 mb-4">How to set it up at home</h2>
+        <ol className="list-decimal space-y-2 pl-5 leading-relaxed text-muted-foreground">
+          <li>Walk around your house at night and list every dark spot and entry point.</li>
+          <li>Put motion-activated lights on those spots first.</li>
+          <li>Add motion or door and window sensors that send an alert to your phone.</li>
+          <li>Set up lighting routines so the house looks occupied when you're out.</li>
+          <li>Keep your cameras. Use them as a backup layer, not as the main defense.</li>
+        </ol>
+        <p className="leading-relaxed text-muted-foreground">
+          All of this works with <Link href="/alexa" className="underline underline-offset-4">Alexa</Link>, <Link href="/google-home" className="underline underline-offset-4">Google Home</Link> and <Link href="/apple-home" className="underline underline-offset-4">Apple Home</Link>, so you can start small and add more later. Our <Link href={blogPath(2)} className="underline underline-offset-4">budget security guide</Link> lists what to buy and in what order.
+        </p>
+
+        <h2 className="text-3xl sm:text-4xl mt-14 mb-4">The bottom line</h2>
+        <p className="leading-relaxed text-muted-foreground">
+          CCTV isn't useless. It helps with evidence and with identifying people after the fact. But if it's the only thing protecting your home, it's not enough.
+        </p>
+        <p className="leading-relaxed text-muted-foreground">
+          In our neighborhood, 24 of 28 burglarized homes had cameras. The one that never got hit relied on sensors and lights.
+        </p>
+        <p className="leading-relaxed text-muted-foreground">
+          Want help planning a setup for your home? See our <Link href="/services/security" className="underline underline-offset-4">security services</Link> or email <a href="mailto:info@smarterhomephilippines.com" className="underline underline-offset-4">info@smarterhomephilippines.com</a>.
+        </p>
+        <p className="text-sm leading-relaxed text-muted-foreground">
+          Source: Piza, E. L., Welsh, B. C., Farrington, D. P., and Thomas, A. L. (2019). <a href="https://doi.org/10.1111/1745-9133.12419" className="underline underline-offset-4" target="_blank" rel="noopener noreferrer">CCTV surveillance for crime prevention: A 40-year systematic review with meta-analysis</a>. Criminology &amp; Public Policy, 18(1), 135-159.
+        </p>
+      </>
+    )
   }
 }
 

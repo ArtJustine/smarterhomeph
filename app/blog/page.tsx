@@ -9,6 +9,14 @@ import { abs, breadcrumb, graph, webPage } from "@/lib/schema"
 
 const blogPosts = [
   {
+    id: 9,
+    title: "Does CCTV Stop Burglars in the Philippines? What Worked in Our Neighborhood",
+    excerpt: "In ten years, 24 of the 28 burglarized homes on our street had CCTV. Why cameras alone fall short, and the motion sensors and lighting that worked instead.",
+    date: "December 1, 2026",
+    author: "Art Gonzales",
+    category: "Security",
+  },
+  {
     id: 8,
     title: "How to Cut Your Aircon Electricity Bill in the Philippines With a Smart Home",
     excerpt: "Five simple automations that stop aircon waste, what each one needs, and what a smart home can't fix.",
