@@ -10,6 +10,13 @@ const stats = [
   { value: "59", label: "automations running" },
   { value: "6", label: "motorized curtains and blinds" },
   { value: "3", label: "platforms: Alexa, Apple Home, Google Home" },
+  { value: "22", label: "lights" },
+  { value: "6", label: "door sensors" },
+  { value: "3", label: "window sensors" },
+  { value: "12", label: "motion sensors" },
+  { value: "8", label: "cameras" },
+  { value: "2", label: "smart locks" },
+  { value: "1", label: "robot vacuum" },
 ]
 
 const daily = [
@@ -78,9 +85,11 @@ export default function MabalacatHomeCaseStudy() {
                 </dd>
               </div>
             ))}
+            {/* Fills the empty cell in the last row so the grid lines stay clean */}
+            <div aria-hidden className="hidden bg-background sm:block" />
           </dl>
           <p className="mt-6 max-w-2xl text-sm leading-relaxed text-muted-foreground">
-            Counts are taken from the live system. We do not have client reviews yet, so we are showing the work instead.
+            Every count comes straight from the live system, so this is exactly what runs in the house today.
           </p>
         </section>
 
