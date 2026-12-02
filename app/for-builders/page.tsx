@@ -5,11 +5,19 @@ import { SiteFooter } from "@/components/site-footer"
 import { PageHeader } from "@/components/page-header"
 import { Button } from "@/components/ui/button"
 
+const reasons = [
+  { title: "Walls only close once", body: "A missed neutral wire or LAN point can mean chipping, repainting and an unhappy buyer. We catch these while the walls are still open." },
+  { title: "Smart devices need a plan", body: "Cameras, smart locks, aircon control and WiFi that reaches upstairs all work better when the wiring and network are planned early." },
+  { title: "Your team has enough to do", body: "We handle device planning, the network, setup and the homeowner’s questions about the system, so your crew can stay on the build." },
+]
+
 const offers = [
-  { title: "A pre-wiring plan per house type", body: "We mark up your plans or a site visit with switch positions, network points, camera cable runs and power spots, so your crew knows exactly what to rough in." },
-  { title: "Fewer callbacks after turnover", body: "Neutral wires at the switches, conduit where cameras go and a LAN point in the right rooms mean the smart devices go in cleanly and your client does not call you about it." },
-  { title: "Install and handover", body: "After finishing, we install and set up the devices and show the homeowner how everything works. You hand over a house that works on day one." },
-  { title: "One point of contact", body: "One team plans, installs and supports it. You do not chase three suppliers or explain the plan to the homeowner a second time." },
+  { title: "A stronger selling point", body: "Offer buyers a home that is ready for smart living, not just newly built." },
+  { title: "An extra upgrade to sell", body: "Add a fixed smart home package per house type. Your buyer sees a clear option and we handle the details." },
+  { title: "Fewer callbacks", body: "Wiring, network points and device spots are planned before turnover, so devices go in cleanly later." },
+  { title: "A cleaner handover", body: "We install, set up and walk your buyer through how everything works." },
+  { title: "Your crew stays your crew", body: "Your electrician still does the wiring. We give them a marked-up plan of what to run and where." },
+  { title: "One point of contact", body: "One team plans, installs and supports it. No chasing three suppliers." },
 ]
 
 const checklist = [
@@ -45,24 +53,40 @@ export default function ForBuildersPage() {
           eyebrow="For builders and contractors"
           title={
             <>
-              Smart home pre-wiring, <span className="italic text-primary-ink">before the walls close.</span>
+              Build homes that are <span className="italic text-primary-ink">ready for smart living.</span>
             </>
           }
-          intro="We work with builders, contractors and architects in Central Luzon to plan the wiring and network a smart home needs, then install it after you finish."
+          intro="For builders, contractors and architects in Central Luzon. We plan the wiring and network, your electrician roughs it in, and we install after you finish."
         >
           <Button asChild size="lg" className="mt-6 h-12 rounded-full px-7">
             <Link href="/contact">
-              Talk about a project <ArrowRight className="ml-2 h-4 w-4" />
+              Send a floor plan <ArrowRight className="ml-2 h-4 w-4" />
             </Link>
           </Button>
         </PageHeader>
 
-        {/* What we do */}
+        {/* Why you need us */}
+        <section className="border-b bg-secondary/60">
+          <div className="container py-20 lg:py-28">
+            <p className="eyebrow mb-4">Why you need us</p>
+            <h2 className="mb-12 max-w-2xl text-balance text-4xl leading-tight sm:text-5xl">The expensive mistakes happen before anyone buys a device.</h2>
+            <ul className="grid gap-px overflow-hidden rounded-lg border bg-border lg:grid-cols-3">
+              {reasons.map((r) => (
+                <li key={r.title} className="bg-background p-7">
+                  <h3 className="text-3xl leading-tight">{r.title}</h3>
+                  <p className="mt-3 leading-relaxed text-muted-foreground">{r.body}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
+        {/* What's in it for you */}
         <section className="container pt-12 pb-20 lg:pt-20 lg:pb-28">
           <div className="grid gap-12 lg:grid-cols-12">
             <div className="lg:col-span-4">
-              <p className="eyebrow mb-4">What you get</p>
-              <h2 className="text-balance text-4xl leading-tight sm:text-5xl">A smart home option your buyers will ask about.</h2>
+              <p className="eyebrow mb-4">What’s in it for you</p>
+              <h2 className="text-balance text-4xl leading-tight sm:text-5xl">More to sell, less to fix.</h2>
             </div>
             <ul className="grid gap-px overflow-hidden rounded-lg border bg-border sm:grid-cols-2 lg:col-span-8">
               {offers.map((o) => (
@@ -139,10 +163,10 @@ export default function ForBuildersPage() {
           <div className="relative overflow-hidden rounded-xl border border-primary/30 bg-primary/10 px-8 py-16 text-foreground sm:px-14 lg:py-20">
             <div aria-hidden className="pointer-events-none absolute -right-24 -top-24 h-96 w-96 rounded-full bg-primary/25 blur-3xl" />
             <h2 className="relative max-w-2xl text-balance text-4xl leading-[1.05] sm:text-6xl">
-              Building in Central Luzon? <span className="italic text-primary">Let us plan the smart part.</span>
+              Building something now? <span className="italic text-primary">Plan it before the walls close.</span>
             </h2>
             <p className="relative mt-5 max-w-lg text-lg text-foreground/70">
-              Send a floor plan or the project location. We reply with a short pre-wiring plan and what it involves, before anything is agreed.
+              Send a floor plan or the project location. We reply with a short pre-wiring plan and what it involves. No hard sell.
             </p>
             <div className="relative mt-8 flex flex-wrap gap-3">
               <Button asChild size="lg" className="h-12 rounded-full bg-primary px-7 text-primary-foreground hover:bg-primary/90">
