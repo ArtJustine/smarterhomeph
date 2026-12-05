@@ -32,9 +32,9 @@ export const blogSeo: Record<number, { slug: string; keyword: string; title: str
   5: {
     slug: "smart-home-integration",
     keyword: "smart home integration",
-    title: "Smart Home Integration: How to Connect Devices From Different Brands",
+    title: "Smart Home Integration in the Philippines: Make Your Devices Work Together",
     description:
-      "Smart home integration explained: how to make devices from different brands and ecosystems work together, and where Matter fits in.",
+      "Smart home integration in the Philippines explained: how it works, the best system for your home, examples, pros and cons, and what to check first.",
   },
   6: {
     slug: "smart-home-for-elderly",

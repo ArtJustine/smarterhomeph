@@ -66,8 +66,8 @@ const blogPosts = [
   },
   {
     id: 5,
-    title: "Smart Home Integration: How to Connect Devices From Different Brands",
-    excerpt: "Learn how to make different smart home ecosystems work together for a seamless experience.",
+    title: "Smart Home Integration in the Philippines: Make Your Devices Work Together",
+    excerpt: "Smart home integration in the Philippines explained: how it works, the best system for your home, examples, pros and cons, and what to check first.",
     date: "February 28, 2025",
     author: "Art Gonzales",
     category: "Ecosystems",
