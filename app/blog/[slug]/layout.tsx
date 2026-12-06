@@ -9,11 +9,13 @@ const published: Record<number, string> = {
   5: "2025-02-28", 6: "2025-02-23", 7: "2026-11-11", 8: "2026-11-28", 9: "2026-12-01",
 }
 
+const modified: Record<number, string> = { 1: "2026-12-06", 7: "2026-12-06" }
+
 function getPost(slug: string) {
   const id = blogSlugToId(slug)
   if (!id) return undefined
   const { title, description } = blogSeo[id]
-  return { id, title, description, published: published[id] }
+  return { id, title, description, published: published[id], modified: modified[id] }
 }
 
 export const dynamicParams = false
@@ -52,6 +54,7 @@ export default async function Layout({
               headline: post.title,
               description: post.description,
               datePublished: post.published,
+              dateModified: post.modified ?? post.published,
               inLanguage: "en-PH",
               mainEntityOfPage: { "@id": `${abs(path)}#webpage` },
               author: { "@id": BUSINESS_ID },

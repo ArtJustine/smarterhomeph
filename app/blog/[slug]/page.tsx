@@ -14,6 +14,7 @@ const BLOG_POSTS_DETAIL: Record<number, {
   title: string
   subtitle: string
   date: string
+  updated?: string
   author: string
   authorRole: string
   authorAvatar: string
@@ -26,6 +27,7 @@ const BLOG_POSTS_DETAIL: Record<number, {
     title: "Smart Home Devices in the Philippines: 10 to Buy First (With Prices)",
     subtitle: "Ten devices that make a daily difference, what each one does, and the Philippine checks to make before you order.",
     date: "March 20, 2025",
+    updated: "December 6, 2026",
     author: "Art Gonzales",
     authorRole: "Smarter Home PH",
     authorAvatar: "",
@@ -38,50 +40,47 @@ const BLOG_POSTS_DETAIL: Record<number, {
           The best smart home devices in the Philippines are the ones that change your day, not the ones with the most features. These ten are listed in the order most homes should buy them.
         </p>
         <p className="leading-relaxed text-muted-foreground">
-          Every device here works over normal home wifi. Prices below come from local listings and a recent TP-Link Philippines guide, so treat them as rough numbers.
+          Most of these work over normal home wifi, though some sensors need a small hub. Prices are rough figures from Philippine listings checked up to December 2026, so confirm them before you order.
         </p>
 
         <h2 className="text-3xl sm:text-4xl mt-14 mb-4">The ten, in buying order</h2>
         <ol className="list-decimal space-y-4 pl-5 leading-relaxed text-muted-foreground">
           <li>
-            <strong className="text-foreground">Smart plug.</strong> Schedule a fan, lamp or charger, or switch it off from your phone. Listings run from a few hundred pesos. Check the wattage rating first and skip it for aircon.
+            <strong className="text-foreground">Smart plug.</strong> Schedule a fan, lamp or charger, or switch it off from your phone. Listings run about ₱490 to ₱690. Check the wattage rating first and skip it for aircon.
           </li>
           <li>
-            <strong className="text-foreground">Smart bulb.</strong> Set a schedule, dim it, or change the colour. Basic wifi bulbs can be found for under ₱700. Check for 220 to 240V and your base type, usually E27.
+            <strong className="text-foreground">Smart bulb.</strong> Set a schedule, dim it, or change the colour. Basic wifi bulbs run from about ₱310 to ₱700. Check for 220 to 240V and your base type, usually E27.
           </li>
           <li>
             <strong className="text-foreground">Indoor wifi camera.</strong> Look in on a pet, a helper or a sleeping child. A good budget camera is about ₱1,500 to ₱3,000, and models with microSD recording save you monthly fees.
           </li>
           <li>
-            <strong className="text-foreground">Video doorbell.</strong> See and talk to whoever is at the gate without leaving the sofa. Good for deliveries and for anyone who can't get to the door quickly.
+            <strong className="text-foreground">Video doorbell.</strong> See and talk to whoever is at the gate without leaving the sofa. Kits from known brands run about ₱4,000 to ₱6,000. Good for deliveries and for anyone who can't get to the door quickly.
           </li>
           <li>
-            <strong className="text-foreground">Smart lock.</strong> Open with a PIN or fingerprint and stop worrying about lost keys. Always keep a physical key as a backup.
+            <strong className="text-foreground">Smart lock.</strong> Open with a PIN or fingerprint and stop worrying about lost keys. Prices range widely, from about ₱3,300 to ₱13,500 and up. Always keep a physical key as a backup.
           </li>
           <li>
-            <strong className="text-foreground">Door and motion sensors.</strong> Small and cheap, and they trigger other devices. A door opens at night and a light comes on, for example.
+            <strong className="text-foreground">Door and motion sensors.</strong> Small and cheap (a Tapo motion sensor is listed at about ₱630, plus the hub it needs), and they trigger other devices. A door opens at night and a light comes on, for example.
           </li>
           <li>
-            <strong className="text-foreground">Aircon controller.</strong> Turn on your split-type aircon 20 minutes before you get home instead of leaving it running all day. Works with most remote-controlled units.
+            <strong className="text-foreground">Aircon controller.</strong> Turn on your split-type aircon 20 minutes before you get home instead of leaving it running all day. Works with most remote-controlled units. A basic wifi infrared remote starts at about ₱500.
           </li>
           <li>
-            <strong className="text-foreground">Smart speaker.</strong> Voice control for everything above. "Turn off the lights" beats finding your phone. Pick the platform you'll stick with: <Link href="/alexa" className="underline underline-offset-4">Alexa</Link>, <Link href="/google-home" className="underline underline-offset-4">Google Home</Link> or <Link href="/apple-home" className="underline underline-offset-4">Apple Home</Link>.
+            <strong className="text-foreground">Smart speaker.</strong> An Echo Pop runs about ₱2,500 to ₱3,400. Voice control for the compatible devices on this list. "Turn off the lights" beats finding your phone. Pick the platform you'll stick with: <Link href="/alexa" className="underline underline-offset-4">Alexa</Link>, <Link href="/google-home" className="underline underline-offset-4">Google Home</Link> or <Link href="/apple-home" className="underline underline-offset-4">Apple Home</Link>.
           </li>
           <li>
-            <strong className="text-foreground">Robot vacuum.</strong> Set it to run while you're out. Works best in a mostly open floor plan with few cables on the floor.
+            <strong className="text-foreground">Robot vacuum.</strong> Entry models start around ₱4,600. Set it to run while you're out. Works best in a mostly open floor plan with few cables on the floor.
           </li>
           <li>
-            <strong className="text-foreground">Curtain motor.</strong> Opens with the morning light and closes at night. Nice to have, not a first purchase.
+            <strong className="text-foreground">Curtain motor.</strong> About ₱12,000 and up. Opens with the morning light and closes at night. Nice to have, not a first purchase.
           </li>
         </ol>
 
         <h2 className="text-3xl sm:text-4xl mt-14 mb-4">Check before you pay</h2>
-        <ul className="list-disc space-y-2 pl-5 leading-relaxed text-muted-foreground">
-          <li><strong className="text-foreground">Voltage.</strong> Some listings are made for 100 to 125V. Look for 220 to 240V.</li>
-          <li><strong className="text-foreground">2.4GHz wifi.</strong> Many cheap devices only connect to 2.4GHz.</li>
-          <li><strong className="text-foreground">Platform support.</strong> Make sure the box says it works with Alexa, Google Home or Apple Home. Matter devices work with all three.</li>
-          <li><strong className="text-foreground">Return policy.</strong> Buy from a seller you can return to if it doesn't fit your door, bulb base or aircon.</li>
-        </ul>
+        <p className="leading-relaxed text-muted-foreground">
+          Look for 220 to 240V, 2.4GHz wifi support, your platform (or Matter) on the box, and a seller that accepts returns. The <Link href={blogPath(7)} className="underline underline-offset-4">starter guide</Link> explains these checks.
+        </p>
 
         <h2 className="text-3xl sm:text-4xl mt-14 mb-4">Which ones need an installer</h2>
         <p className="leading-relaxed text-muted-foreground">
@@ -90,10 +89,7 @@ const BLOG_POSTS_DETAIL: Record<number, {
 
         <h2 className="text-3xl sm:text-4xl mt-14 mb-4">Don't forget brownouts</h2>
         <p className="leading-relaxed text-muted-foreground">
-          No power means no router, and no router means most of these devices go offline.
-        </p>
-        <p className="leading-relaxed text-muted-foreground">
-          A small UPS for your modem and router fixes most of it. Units under ₱1,000 can keep a router running for roughly 1 to 2 hours, depending on the model.
+          No power means no router, so put your modem and router on a small UPS. Our <Link href={blogPath(7)} className="underline underline-offset-4">starter guide</Link> covers brownout planning.
         </p>
 
         <h2 className="text-3xl sm:text-4xl mt-14 mb-4">What to skip at first</h2>
@@ -104,7 +100,7 @@ const BLOG_POSTS_DETAIL: Record<number, {
         </ul>
 
         <p className="leading-relaxed text-muted-foreground">
-          New to all this? Start with our <Link href={blogPath(7)} className="underline underline-offset-4">beginner guide</Link>. If you're in Pampanga, Tarlac or Bulacan and want help picking and installing, use our <Link href="/services" className="underline underline-offset-4">services page</Link> to send us a room by room list for a quote.
+          If you're in Pampanga, Tarlac or Bulacan and want help picking and installing, use our <Link href="/services" className="underline underline-offset-4">services page</Link> to send us a room by room list for a quote.
         </p>
       </>
     )
@@ -508,8 +504,8 @@ const BLOG_POSTS_DETAIL: Record<number, {
     )
   },
   7: {
-    title: "How to Start a Smart Home in the Philippines (and What to Buy First)",
-    subtitle: "A plain guide to what a smart home is, what it costs to begin, and the Philippine details most guides skip.",
+    title: "How to Start a Smart Home in the Philippines",
+    subtitle: "A plain guide to what a smart home is, how to begin, and the Philippine details most guides skip.",
     date: "November 11, 2026",
     author: "Art Gonzales",
     authorRole: "Smarter Home PH",
@@ -546,16 +542,12 @@ const BLOG_POSTS_DETAIL: Record<number, {
           <li><strong className="text-foreground">Bulb base.</strong> Check whether your fixtures take E27 or another base before you order a pack.</li>
         </ul>
 
-        <h2 className="text-3xl sm:text-4xl mt-14 mb-4">What to buy first, in order</h2>
-        <ol className="list-decimal space-y-3 pl-5 leading-relaxed text-muted-foreground">
-          <li><strong className="text-foreground">A smart plug.</strong> It turns a fan, lamp or charger into something you can schedule. Listings we checked in November 2026 ran from about ₱490 to ₱690.</li>
-          <li><strong className="text-foreground">A smart bulb.</strong> A wifi colour bulb with no hub was listed at about ₱310 at a local retailer.</li>
-          <li><strong className="text-foreground">A camera or video doorbell.</strong> This is where most people feel the biggest day-to-day difference.</li>
-          <li><strong className="text-foreground">A smart lock.</strong> Worth doing once the basics are working.</li>
-          <li><strong className="text-foreground">An aircon controller.</strong> It lets you cool the room before you get home instead of leaving the unit on all day.</li>
-        </ol>
+        <h2 className="text-3xl sm:text-4xl mt-14 mb-4">Start small</h2>
         <p className="leading-relaxed text-muted-foreground">
-          Prices move and stock sells out, so treat these as a rough guide. Locks, cameras and aircon controllers vary a lot by brand, so ask for a written quote instead of guessing.
+          Begin with one smart plug. Once it works well on your wifi, add a bulb, then a camera. Locks and aircon control can come after.
+        </p>
+        <p className="leading-relaxed text-muted-foreground">
+          For the full buying order and peso prices, see <Link href={blogPath(1)} className="underline underline-offset-4">10 smart home devices to buy first</Link>.
         </p>
 
         <h2 className="text-3xl sm:text-4xl mt-14 mb-4">Plan for brownouts</h2>
@@ -858,7 +850,7 @@ export default function BlogPostPage({ params }: { params: Promise<{ slug: strin
               <h1 className="mt-4 text-balance text-5xl leading-[1.03] sm:text-6xl lg:text-7xl">{post.title}</h1>
               <p className="mt-6 max-w-2xl text-xl leading-relaxed text-muted-foreground">{post.subtitle}</p>
               <p className="eyebrow mt-8">
-                By {post.author}, {post.authorRole} · {post.date}
+                By {post.author}, {post.authorRole} · {post.date}{post.updated ? ` · Updated ${post.updated}` : ""}
               </p>
             </div></div>
           </header>

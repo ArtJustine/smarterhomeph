@@ -46,9 +46,9 @@ export const blogSeo: Record<number, { slug: string; keyword: string; title: str
   7: {
     slug: "how-to-start-a-smart-home-philippines",
     keyword: "how to start a smart home philippines",
-    title: "How to Start a Smart Home in the Philippines (and What to Buy First)",
+    title: "How to Start a Smart Home in the Philippines",
     description:
-      "How to start a smart home in the Philippines: what to buy first, what it costs, and the voltage, 2.4GHz wifi, brownout and installer details to check.",
+      "How to start a smart home in the Philippines: what you need on day one, plus the voltage, 2.4GHz wifi, brownout and installer details to check.",
   },
   8: {
     slug: "cut-aircon-electricity-bill-philippines",

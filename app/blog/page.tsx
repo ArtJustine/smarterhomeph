@@ -26,8 +26,8 @@ const blogPosts = [
   },
   {
     id: 7,
-    title: "How to Start a Smart Home in the Philippines (and What to Buy First)",
-    excerpt: "What to buy first, what it costs to begin, and the Philippine details to check before you order: voltage, 2.4GHz wifi and brownouts.",
+    title: "How to Start a Smart Home in the Philippines",
+    excerpt: "What you need on day one and the Philippine details to check before you order: voltage, 2.4GHz wifi and brownouts.",
     date: "November 11, 2026",
     author: "Art Gonzales",
     category: "Getting started",
@@ -37,6 +37,7 @@ const blogPosts = [
     title: "Smart Home Devices in the Philippines: 10 to Buy First (With Prices)",
     excerpt: "Ten devices that make a daily difference, what each one does, and the voltage, wifi and brownout checks to make before you order.",
     date: "March 20, 2025",
+    updated: "December 6, 2026",
     author: "Art Gonzales",
     category: "Devices",
   },
@@ -129,6 +130,7 @@ export default function BlogPage() {
                 >
                   <div className="eyebrow flex gap-3 md:block md:space-y-2">
                     <p>{post.date}</p>
+                    {"updated" in post && <p>Updated {post.updated}</p>}
                     <p className="text-primary-ink">{post.category}</p>
                   </div>
                   <div>
