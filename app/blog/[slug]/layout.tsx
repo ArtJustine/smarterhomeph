@@ -2,6 +2,7 @@ import type { Metadata } from "next"
 import { pageMeta, SITE_NAME } from "@/lib/site"
 import { JsonLd } from "@/components/json-ld"
 import { blogSeo, blogSlugToId } from "@/lib/blog-seo"
+import { CHIYU_POSTS, getChiyuPost } from "@/content/chiyu-posts"
 import { BUSINESS_ID, abs, breadcrumb, graph, webPage } from "@/lib/schema"
 
 const published: Record<number, string> = {
@@ -13,7 +14,10 @@ const modified: Record<number, string> = { 1: "2026-12-06", 7: "2026-12-06" }
 
 function getPost(slug: string) {
   const id = blogSlugToId(slug)
-  if (!id) return undefined
+  if (!id) {
+    const c = getChiyuPost(slug)
+    return c ? { id: 0, title: c.title, description: c.description, published: c.isoDate, modified: undefined as string | undefined } : undefined
+  }
   const { title, description } = blogSeo[id]
   return { id, title, description, published: published[id], modified: modified[id] }
 }
@@ -21,7 +25,7 @@ function getPost(slug: string) {
 export const dynamicParams = false
 
 export function generateStaticParams() {
-  return Object.values(blogSeo).map((p) => ({ slug: p.slug }))
+  return [...Object.values(blogSeo).map((p) => ({ slug: p.slug })), ...CHIYU_POSTS.map((p) => ({ slug: p.slug }))]
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {

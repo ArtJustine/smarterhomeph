@@ -5,6 +5,7 @@ import { SiteFooter } from "@/components/site-footer"
 import { PageHeader } from "@/components/page-header"
 import { JsonLd } from "@/components/json-ld"
 import { blogPath } from "@/lib/blog-seo"
+import { CHIYU_POSTS } from "@/content/chiyu-posts"
 import { abs, breadcrumb, graph, webPage } from "@/lib/schema"
 
 const blogPosts = [
@@ -83,6 +84,22 @@ const blogPosts = [
   },
 ]
 
+const chiyuListing = CHIYU_POSTS.map((p) => ({
+  href: `/blog/${p.slug}`,
+  title: p.title,
+  excerpt: p.excerpt,
+  date: p.date,
+  author: p.author,
+  category: p.category,
+}))
+
+type Listing = { href: string; title: string; excerpt: string; date: string; updated?: string; author: string; category: string }
+
+const listing: Listing[] = [
+  ...chiyuListing,
+  ...blogPosts.map((p) => ({ ...p, href: blogPath(p.id) })),
+]
+
 export default function BlogPage() {
   return (
     <div className="flex min-h-screen flex-col">
@@ -101,10 +118,10 @@ export default function BlogPage() {
             breadcrumb([{ name: "Blog", path: "/blog" }]),
             {
               "@type": "ItemList",
-              itemListElement: blogPosts.map((post, i) => ({
+              itemListElement: listing.map((post, i) => ({
                 "@type": "ListItem",
                 position: i + 1,
-                url: abs(blogPath(post.id)),
+                url: abs(post.href),
                 name: post.title,
               })),
             },
@@ -122,15 +139,15 @@ export default function BlogPage() {
 
         <section className="container pt-12 pb-24 lg:pt-20 lg:pb-32">
           <ul className="border-b">
-            {blogPosts.map((post) => (
-              <li key={post.id} className="border-t">
+            {listing.map((post) => (
+              <li key={post.href} className="border-t">
                 <Link
-                  href={blogPath(post.id)}
+                  href={post.href}
                   className="group grid gap-3 py-8 transition-colors hover:bg-card md:grid-cols-[11rem_1fr_auto] md:gap-10 md:px-2"
                 >
                   <div className="eyebrow flex gap-3 md:block md:space-y-2">
                     <p>{post.date}</p>
-                    {"updated" in post && <p>Updated {post.updated}</p>}
+                    {post.updated && <p>Updated {post.updated}</p>}
                     <p className="text-primary-ink">{post.category}</p>
                   </div>
                   <div>

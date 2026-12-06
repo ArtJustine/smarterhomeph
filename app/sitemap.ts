@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next"
 import { blogPath, blogSeo } from "@/lib/blog-seo"
 import { SITE_URL } from "@/lib/site"
+import { CHIYU_POSTS } from "@/content/chiyu-posts"
 import { serviceTopics } from "@/lib/service-topics"
 import { cityPages } from "@/lib/cities"
 import { provincePages } from "@/lib/provinces"
@@ -22,6 +23,7 @@ const routes: { path: string; priority: number }[] = [
   { path: "/faqs", priority: 0.7 },
   { path: "/blog", priority: 0.7 },
   ...Object.keys(blogSeo).map((id) => ({ path: blogPath(Number(id)), priority: Number(id) >= 7 ? 0.6 : 0.5 })),
+  ...CHIYU_POSTS.map((p) => ({ path: `/blog/${p.slug}`, priority: 0.6 })),
   { path: "/privacy-policy", priority: 0.2 },
 ]
 

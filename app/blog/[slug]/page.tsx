@@ -8,6 +8,13 @@ import { SiteHeader } from "@/components/site-header"
 import { SiteFooter } from "@/components/site-footer"
 import { toast } from "sonner"
 import { blogSeo, blogSlugToId, blogPath } from "@/lib/blog-seo"
+import { getChiyuPost } from "@/content/chiyu-posts"
+
+const HTML_BODY =
+  "space-y-6 [&_h2]:mt-14 [&_h2]:mb-4 [&_h2]:text-3xl sm:[&_h2]:text-4xl [&_h3]:mt-8 [&_h3]:mb-2 [&_h3]:text-2xl " +
+  "[&_p]:leading-relaxed [&_p]:text-muted-foreground [&_p:first-child]:text-xl [&_p:first-child]:text-foreground " +
+  "[&_ul]:list-disc [&_ol]:list-decimal [&_ul]:pl-5 [&_ol]:pl-5 [&_ul]:space-y-3 [&_ol]:space-y-3 " +
+  "[&_li]:leading-relaxed [&_li]:text-muted-foreground [&_strong]:text-foreground [&_a]:underline [&_a]:underline-offset-4"
 
 // Structured blog articles content
 const BLOG_POSTS_DETAIL: Record<number, {
@@ -793,7 +800,23 @@ export default function BlogPostPage({ params }: { params: Promise<{ slug: strin
   const resolvedParams = use(params)
   const id = blogSlugToId(resolvedParams.slug) ?? 0
 
-  const post = BLOG_POSTS_DETAIL[id]
+  const chiyu = getChiyuPost(resolvedParams.slug)
+  const post =
+    BLOG_POSTS_DETAIL[id] ??
+    (chiyu
+      ? {
+          title: chiyu.title,
+          subtitle: chiyu.description,
+          date: chiyu.date,
+          author: chiyu.author,
+          authorRole: "Smarter Home PH",
+          authorAvatar: "",
+          readTime: chiyu.readTime,
+          category: chiyu.category,
+          image: chiyu.image,
+          content: <div className={HTML_BODY} dangerouslySetInnerHTML={{ __html: chiyu.content }} />,
+        }
+      : undefined)
 
   if (!post) {
     return (
