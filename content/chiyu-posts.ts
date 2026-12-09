@@ -32,20 +32,20 @@ export const CHIYU_POSTS: ChiyuPost[] = [
 <p>It mostly is. But three checks come before the schedule, and most guides skip them. We went through the DTI notices and the plug makers' own spec pages to pull them together.</p>
 <h2>Check 1: the sticker on the lights</h2>
 <p>The Philippines has mandatory certification for many Christmas lights. <a href="https://dti.gov.ph/regions/region-11/dti-11-reminds-consumers-prioritize-safety-when-buying-christmas-lights">DTI says</a> to look for the PS mark or the ICC sticker, and you can look up the PS or ICC number on the DTI-BPS approved list.</p>
-<p>Don't assume every set needs one, though. <a href="https://www.sunstar.com.ph/davao/dti-davao-reiterates-mandatory-certification-for-christmas-lights">SunStar's report on DTI Davao</a> says indoor sets and sets marked for indoor/outdoor use are covered. Outdoor-only sets, rope lights, DC sets, neon lights and sets with a power adapter are exempt.</p>
+<p>Don't assume every set needs one, though. SunStar's report on DTI Davao says indoor sets and sets marked for indoor/outdoor use are covered. Outdoor-only sets, rope lights, DC sets, neon lights and sets with a power adapter are exempt.</p>
 <p>If your set has no mark, ask the seller which group it falls in before you plug it in.</p>
 <h2>Check 2: the plug's load rating</h2>
 <p>Every plug has a maximum load, and your lights add up fast when you run several strings. Watts equal volts times amps, and the label on each set or its box usually lists the watts. Add them up and stay well under the plug's number.</p>
-<p>Ratings differ by model and region. For example, <a href="https://www.tapo.com/sg/product/tapo-p110-smart-plug/v1/specs">Tapo's Singapore spec page for the P110</a> lists 2990W at 13A. <a href="https://www.tapo.com/pl/faq/1072/">Tapo's help page</a> says limits differ by model and region, and warns about power adapters rated 60 to 75W, because their start-up surge can damage the plug.</p>
+<p>Ratings differ by model and region. For example, Tapo's Singapore spec page for the P110 lists 2990W at 13A. <a href="https://www.tapo.com/pl/faq/1072/">Tapo's help page</a> says limits differ by model and region, and warns about power adapters rated 60 to 75W, because their start-up surge can damage the plug.</p>
 <p>Read the label on the exact plug you buy. Don't trust a number from another country's page.</p>
 <h2>Check 3: indoors or outdoors</h2>
-<p>A regular smart plug is made for indoor use. The P110 page above lists an operating range of 0 to 35 °C and 10 to 90% humidity, non-condensing, and it does not say outdoor.</p>
+<p>A regular smart plug is made for indoor use. Tapo's P110 page lists an operating range of 0 to 35 °C and 10 to 90% humidity, non-condensing, and it does not say outdoor.</p>
 <p>For a porch or garden, you need an outdoor plug. <a href="https://www.tapo.com/ph/product/tapo-p400m-smart-plug">Tapo's Philippines page for the P400M</a> lists IP65 weatherproofing and two outlets. The lights still have to be rated for outdoor use too.</p>
 <p>One limit: we could not confirm the P400M's plug shape for Philippine sockets. Check the plug type on the product page or box before you order.</p>
 <h2>A simple routine</h2>
 <p>Keep it simple. On at dusk, off at bedtime.</p>
 <ul>
-<li><strong>Schedule:</strong> <a href="https://www.tapo.com/ph/product/smart-plug/tapo-p100/">Tapo's page</a> says you can preset a schedule and make countdown timers. If your app has a sunset option, use it. If not, a fixed time like 6pm works.</li>
+<li><strong>Schedule:</strong> Tapo's P100 page says you can preset a schedule and make countdown timers. If your app has a sunset option, use it. If not, a fixed time like 6pm works.</li>
 <li><strong>Group the lights:</strong> Put the whole tree or window on one plug so one switch handles it all, within the load limit.</li>
 <li><strong>After a brownout:</strong> Check the app setting for what the plug does when power returns. For lights, "off" is the safest choice. We cover this in our <a href="/blog/smart-home-brownout-philippines">brownout guide</a>.</li>
 </ul>
@@ -61,7 +61,7 @@ export const CHIYU_POSTS: ChiyuPost[] = [
 <p>A smart plug does not make an uncertified set safe. It also won't save you if you overload it. It only controls when the power goes on and off.</p>
 <h2>Our verdict</h2>
 <p>Yes, use one. It saves you from walking to the socket every night and from leaving the lights on while everyone sleeps. Just check the sticker, the load and the spot first, and the schedule takes two minutes.</p>
-<p>If you want help planning your lights or the rest of your home, use our <a href="/services">services page</a> or <a href="/contact">contact us</a>.</p>
+<p>If you want help planning your lights or the rest of your home, see our <a href="/services">services page</a>.</p>
 <p>Do you run your Christmas lights on a schedule, or do you still switch them by hand?</p>`,
   },
   {
