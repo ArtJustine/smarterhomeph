@@ -15,7 +15,7 @@ const columns = [
     title: "Areas",
     links: [
       ...provincePages.map((p) => ({ name: p.name, href: `/areas/${p.slug}` })),
-      ...cityPages.map((c) => ({ name: c.name, href: `/smart-home-installation/${c.slug}` })),
+      ...cityPages.map((c, i) => ({ name: c.name, href: `/smart-home-installation/${c.slug}`, divider: i === 0 })),
     ],
   },
   {
@@ -63,7 +63,10 @@ export function SiteFooter() {
                 </h3>
                 <ul className="mt-5 space-y-3">
                   {col.links.map((l) => (
-                    <li key={l.href}>
+                    <li
+                      key={l.href}
+                      className={"divider" in l && l.divider ? "border-t border-foreground/15 pt-3" : undefined}
+                    >
                       <Link href={l.href} className="text-sm text-foreground/80 transition-colors hover:text-primary">
                         {l.name}
                       </Link>
