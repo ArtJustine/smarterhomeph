@@ -65,7 +65,7 @@ export function SiteFooter() {
                   {col.links.map((l) => (
                     <li
                       key={l.href}
-                      className={"divider" in l && l.divider ? "border-t border-foreground/15 pt-3" : undefined}
+                      className={"divider" in l && l.divider ? "border-t border-foreground/40 pt-3" : undefined}
                     >
                       <Link href={l.href} className="text-sm text-foreground/80 transition-colors hover:text-primary">
                         {l.name}
