@@ -6,6 +6,7 @@ import { SiteHeader } from "@/components/site-header"
 import { SiteFooter } from "@/components/site-footer"
 import { SmartHome3D } from "@/components/home-3d/smart-home-3d"
 import { ExplainerVideo } from "@/components/explainer-video"
+import { FeatureCarousel } from "@/components/feature-carousel"
 import { platformList } from "@/lib/platforms"
 
 const platformImages: Record<string, { src: string; alt: string }> = {
@@ -135,6 +136,17 @@ export default function Home() {
             </h2>
             <ExplainerVideo />
           </div>
+        </section>
+
+        {/* Why us */}
+        <section className="band paper-1 container py-20 lg:py-28">
+          <div className="mb-12 max-w-2xl">
+            <p className="eyebrow mb-4">Our commitment</p>
+            <h2 className="text-balance text-4xl leading-tight sm:text-5xl">
+              A smart home that is planned, installed and explained.
+            </h2>
+          </div>
+          <FeatureCarousel />
         </section>
 
         {/* Platforms */}
