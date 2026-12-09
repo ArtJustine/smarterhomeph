@@ -1,15 +1,15 @@
 "use client"
 
 import { useCallback, useEffect, useRef, useState } from "react"
-import { Receipt, Wrench, WifiOff, Smartphone, type LucideIcon } from "lucide-react"
+import { Banknote, Wrench, WifiOff, Smartphone, type LucideIcon } from "lucide-react"
 
 type Feature = { icon: LucideIcon; title: string; body: string }
 
 const features: Feature[] = [
   {
-    icon: Receipt,
-    title: "Quote before we buy",
-    body: "You see what goes where and what it costs before anything is ordered. Change the plan as many times as you like.",
+    icon: Banknote,
+    title: "Flexible payment options",
+    body: "Get a clear quote first, then talk to us about payment terms that fit your budget.",
   },
   {
     icon: Wrench,
@@ -64,19 +64,19 @@ export function FeatureCarousel() {
   }
 
   return (
-    <div>
+    <div className="w-full min-w-0 max-w-full">
       <ul
         ref={trackRef}
         onScroll={onScroll}
-        className="-mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-2 [scrollbar-width:none] sm:mx-0 sm:px-0 [&::-webkit-scrollbar]:hidden"
+        className="flex w-full snap-x snap-mandatory gap-4 overflow-x-auto pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
       >
         {features.map((f) => (
           <li
             key={f.title}
-            className="min-w-[78%] shrink-0 snap-start rounded-2xl border bg-background p-8 sm:min-w-[calc(50%-0.5rem)] lg:min-w-[calc(25%-0.75rem)] lg:p-9"
+            className="box-border w-full min-w-0 shrink-0 basis-full snap-start rounded-2xl border bg-background p-7 sm:basis-[calc(50%-0.5rem)] sm:p-8 lg:basis-[calc(25%-0.75rem)] lg:p-9"
           >
             <f.icon className="h-9 w-9" strokeWidth={1.5} aria-hidden="true" />
-            <h3 className="mt-10 text-balance text-2xl leading-tight sm:text-[1.7rem]">{f.title}</h3>
+            <h3 className="mt-8 text-balance text-2xl leading-tight sm:text-[1.7rem]">{f.title}</h3>
             <p className="mt-4 leading-relaxed text-muted-foreground">{f.body}</p>
           </li>
         ))}
