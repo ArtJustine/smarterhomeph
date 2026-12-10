@@ -299,6 +299,22 @@ export default async function ServiceTopicPage({ params }: { params: Promise<{ s
             </li>
           </ul>
 
+          {t.slug === "smart-bulbs" && (
+            <div className="mt-10">
+              <p className="eyebrow mb-4">Smart bulbs by room</p>
+              <ul className="flex flex-wrap gap-2">
+                <li>
+                  <Link
+                    href="/services/lighting/smart-bulbs/bedroom"
+                    className="inline-block rounded-full border px-4 py-2 text-sm transition-colors hover:border-foreground/40 hover:bg-card"
+                  >
+                    Bedroom
+                  </Link>
+                </li>
+              </ul>
+            </div>
+          )}
+
           {t.slug === "voice-control" && (
             <div className="mt-10">
               <p className="eyebrow mb-4">Platform guides</p>
