@@ -232,6 +232,10 @@ export default function BedroomSmartBulbsPage() {
                 <Link href="/services/lighting/smart-bulbs" className="text-foreground underline underline-offset-4">
                   smart bulbs guide
                 </Link>
+                . Lighting the gate, porch or lanai too? See our{" "}
+                <Link href="/services/lighting/smart-bulbs/exterior" className="text-foreground underline underline-offset-4">
+                  outdoor smart bulbs page
+                </Link>
                 .
               </p>
             </div>
