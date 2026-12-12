@@ -12,6 +12,7 @@ const routes: { path: string; priority: number }[] = [
   ...["lighting", "security", "climate", "automation", "media-control", "appliances"].map((s) => ({ path: `/services/${s}`, priority: 0.8 })),
   ...serviceTopics.map((t) => ({ path: `/services/${t.service}/${t.slug}`, priority: 0.6 })),
   { path: "/services/lighting/smart-bulbs/bedroom", priority: 0.5 },
+  { path: "/services/lighting/smart-bulbs/exterior", priority: 0.5 },
   ...provincePages.map((p) => ({ path: `/areas/${p.slug}`, priority: 0.8 })),
   ...cityPages.map((c) => ({ path: `/smart-home-installation/${c.slug}`, priority: 0.8 })),
   { path: "/for-builders", priority: 0.7 },
