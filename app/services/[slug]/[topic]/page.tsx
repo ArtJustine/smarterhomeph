@@ -311,6 +311,14 @@ export default async function ServiceTopicPage({ params }: { params: Promise<{ s
                     Bedroom
                   </Link>
                 </li>
+                <li>
+                  <Link
+                    href="/services/lighting/smart-bulbs/exterior"
+                    className="inline-block rounded-full border px-4 py-2 text-sm transition-colors hover:border-foreground/40 hover:bg-card"
+                  >
+                    Exterior
+                  </Link>
+                </li>
               </ul>
             </div>
           )}
